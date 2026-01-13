@@ -17,184 +17,84 @@ h4 {
     font-weight: 400;
     margin-bottom: 30px;
 }
-.jumbotron {
-    background-color: #0e0f1e;
-    color: #fff;
-    padding: 100px 25px;
-    font-family: Montserrat, sans-serif;
+
+/* ===== Information ===== */
+.about-section{
+  background: #f5f7fb;
+  padding: 90px 20px;
 }
-.container-fluid {
-    padding: 60px 50px;
+
+.about-inner{
+  max-width: 1100px;
+  margin: 0 auto;
 }
-.bg-grey {
-    background-color: #f6f6f6;
+
+.about-title{
+  text-align: center;
+  font-size: 34px;
+  font-weight: 800;
+  color: #5b5fdc;
+  margin: 0 0 40px;
+  text-transform: none;
 }
-.logo-small {
-    color: #f4511e;
-    font-size: 50px;
+
+.about-grid{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
 }
-.logo {
-    color: #f4511e;
-    font-size: 200px;
-    
+
+.about-photo{
+  width: 100%;
+  display: block;
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
 }
-.thumbnail {
-    padding: 0 0 15px 0;
-    border: none;
-    border-radius: 0;
+
+
+
+.about-info-list li{
+  display: flex;
+  align-items: flex-start; 
+  gap: 18px;
+  padding: 10px 0;
 }
-.thumbnail img {
+.about-info-list .label{
+  width: 120px;     
+  flex: 0 0 120px;  
+  line-height: 1.2; 
+}
+.about-info-list .value{
+  line-height: 1.2; 
+}
+
+
+.about-info-list .label{
+  font-weight: 700;
+  color: #666;
+}
+
+.about-info-list .value{
+  font-weight: 800;
+  color: #222;
+  margin-bottom: 10px;
+}
+
+
+
+/* responsive */
+@media (max-width: 900px){
+  .about-grid{
+    flex-direction: column;
+    gap: 24px;
+  }
+  .about-info{
     width: 100%;
-    height: 100%;
-    margin-bottom: 10px;
-}
-.carousel-control.right, .carousel-control.left {
-    background-image: none;
-    color: #f4511e;
-}
-.carousel-indicators li {
-    border-color: #f4511e;
-}
-.carousel-indicators li.active {
-    background-color: #f4511e;
-}
-.item h4 {
-    font-size: 19px;
-    line-height: 1.375em;
-    font-weight: 400;
-    font-style: italic;
-    margin: 70px 0;
-}
-.item span {
-    font-style: normal;
-}
-.panel {
-    border: 1px solid #f4511e;
-    border-radius:0 !important;
-    transition: box-shadow 0.5s;
-}
-.panel:hover {
-    box-shadow: 5px 0px 40px rgba(0,0,0, .2);
-}
-.panel-footer .btn:hover {
-    border: 1px solid #f4511e;
-    background-color: #fff !important;
-    color: #f4511e;
-}
-.panel-heading {
-    color: #fff !important;
-    background-color: #f4511e !important;
-    padding: 25px;
-    border-bottom: 1px solid transparent;
-    border-top-left-radius: 0px;
-    border-top-right-radius: 0px;
-    border-bottom-left-radius: 0px;
-    border-bottom-right-radius: 0px;
-}
-.panel-footer {
-    background-color: white !important;
-}
-.panel-footer h3 {
-    font-size: 32px;
-}
-.panel-footer h4 {
-    color: #aaa;
-    font-size: 14px;
-}
-.panel-footer .btn {
-    margin: 15px 0;
-    background-color: #f4511e;
-    color: #fff;
+    max-width: 520px;
+  }
 }
 
-.navbar {
-    margin-bottom: 0;
-    background-color: #0e0f1e;
-    z-index: 9999;
-    border: 0;
-    font-size: 12px !important;
-    line-height: 1.42857143 !important;
-    letter-spacing: 4px;
-    border-radius: 0;
-    font-family: Montserrat, sans-serif;
-    min-height: 70px;
-}
-.navbar.navbar-default .navbar-brand{
-  display: block;
-  width: 150px;          
-  height: 60px;
-  padding: 0 !important; 
-  margin-left: 0;
-  background: url("https://www.doosanbears.com/images/logo.svg") no-repeat center;
-  background-size: contain;
-  text-indent: -9999px;  
-}
-
-
-.navbar li a, .navbar .navbar-brand {
-    color: #fff !important;
-
-}
-.navbar-nav li a:hover, .navbar-nav li.active a {
-    color: #f4511e !important;
-    background-color: #fff !important;
-}
-.navbar-default .navbar-toggle {
-    border-color: transparent;
-    color: #fff !important;
-}
-.product-card {
-  width: 260px;
-  font-family: 'Noto Sans KR', sans-serif;
-}
-
-.product-image {
-  position: relative;
-  width: 100%;
-}
-
-.product-image img {
-  width: 100%;
-  display: block;
-}
-
-.badge {
-  position: absolute;
-  top: 10px;
-  right: 10px;
-  background: #fff;
-  border: 1px solid #ddd;
-  font-size: 12px;
-  padding: 4px 6px;
-}
-
-.product-info {
-  margin-top: 10px;
-}
-
-.product-name {
-  font-size: 14px;
-  margin-bottom: 6px;
-}
-
-.product-price {
-  font-size: 14px;
-}
-
-.product-price .price {
-  font-weight: bold;
-}
-
-.product-price .sale {
-  color: #999;
-  text-decoration: line-through;
-  font-size: 12px;
-  margin-left: 6px;
-}
-.product-price .img{
-    width : 200px;
-    height : auto;
-}
 .topbar{
   position: fixed;
   top: 0;
@@ -338,7 +238,7 @@ h4 {
   color: #fff;
 }
 
-/* ✅ 모바일에서 세로로 쌓이게 */
+
 @media (max-width: 768px){
   .topbar-inner{ padding: 0 14px; }
   .topbar-nav{ gap: 14px; }
