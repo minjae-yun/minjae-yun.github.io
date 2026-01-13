@@ -32,3 +32,20 @@ $(document).ready(function () {
         });
     });
 })
+
+
+document.addEventListener('DOMContentLoaded', () => {
+  const idolSwiper = new Swiper('.idol-swiper', {
+    loop: true,
+    speed: 900,
+    grabCursor: true,
+    autoplay: {
+      delay: 2800,
+      disableOnInteraction: false
+    },
+    navigation: {
+      nextEl: '.idol-swiper .swiper-button-next',
+      prevEl: '.idol-swiper .swiper-button-prev',
+    },
+  });
+});
