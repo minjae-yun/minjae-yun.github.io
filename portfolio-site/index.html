@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>윤민재 포트폴리오</title>
+<meta name="claude:search" content="AI 서비스 백엔드 개발자를 목표로 하는 학생의 개인 포트폴리오 사이트. 프로젝트 다섯 개를 큰 화면 이미지로 훑어보고, 눌러서 문제, 맡은 일, 해결 과정, 결과를 읽는다. 위험도 점수 계산을 직접 눌러 볼 수 있고 상장, 수료증, 이력, 기술도 있다. 남색과 파란색의 개발자 포트폴리오, 웹 이력서.">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0d1526);--ink:light-dark(#14213d,#eef2fb);--mut:light-dark(#52607a,#a9b6d0);--soft:light-dark(#e6edff,#18243f);--line:light-dark(#d5dbe6,#2b3a5c);--blue:light-dark(#1f5eff,#8fb0ff);--navy:#14213d}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-padding-top:76px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 'Noto Sans KR','Apple SD Gothic Neo','Malgun Gothic',sans-serif;word-break:keep-all;overflow-wrap:anywhere;overflow-x:clip}
+h1,h2,h3,p,ul,dl,dd,figure{margin:0}h2{font-size:clamp(30px,4vw,44px);font-weight:900;line-height:1.15}h3{font-size:22px;line-height:1.3}
+img{display:block;max-width:100%;height:auto}a{color:inherit}ul{padding-left:1.1em}li+li{margin-top:4px}.mut{color:var(--mut)}
+.band{padding:clamp(48px,7vw,96px) max(5vw,16px)}.in{max-width:1240px;margin:auto}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style></head><body>
+<style>
+nav{position:sticky;top:0;z-index:5;background:var(--navy);color:#fff;padding:0 max(5vw,16px)}nav div{display:flex;align-items:center;gap:4px 22px;flex-wrap:wrap}
+nav a{text-decoration:none;padding:12px 0;min-height:44px}nav a:first-child{font-weight:900;margin-right:auto}nav a:hover{text-decoration:underline}
+@media(max-width:520px){nav div{gap:0 16px;font-size:15px}nav a:first-child{width:100%;padding-bottom:0}}
+</style>
+<nav aria-label="주요 메뉴"><div class="in"><a href="#home">윤민재</a><a href="#projects">프로젝트</a><a href="#awards">수상·수료</a><a href="#career">이력</a><a href="#skills">기술</a></div></nav>
+<main id="main">
+<div id="homeview">
+<style>
+.hero{background:var(--navy);color:#fff;padding:clamp(72px,11vw,150px) max(5vw,16px)}.hero h1{font-size:clamp(36px,5.6vw,68px);font-weight:900;line-height:1.15}
+.hero p{margin:26px 0 34px;font-size:clamp(17px,1.7vw,21px);color:#d3ddf3;max-width:34em}
+.btn{display:inline-block;background:#fff;color:#14213d;text-decoration:none;font-weight:700;padding:12px 22px;border-radius:8px}.btn:hover{background:#dbe5ff}
+</style>
+<header class="hero" id="home"><div class="in"><h1>AI 서비스 백엔드 개발자를<br>목표로 하는 윤민재입니다</h1>
+<p>AI가 쓸 데이터를 정리하고, API로 연결하고, 실제로 동작하는지 확인합니다. 홍익대학교 소프트웨어융합학과에서 공부하고 있습니다.</p><a class="btn" href="#projects">프로젝트 보기</a></div></header>
+<style>
+#list{display:grid;gap:clamp(48px,7vw,88px);margin-top:44px}
+.row{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center;text-decoration:none}
+.row:nth-child(even){grid-template-columns:minmax(0,1fr) minmax(0,1.35fr)}.row:nth-child(even) .shot{order:2}.shot{background:var(--soft);border-radius:14px;aspect-ratio:16/10;display:grid;place-items:center;overflow:hidden;padding:4%}
+.shot img{max-height:100%;width:auto;border-radius:8px;object-fit:contain;grid-area:1/1}.shot{grid-template-rows:minmax(0,1fr)}.shot.full{padding:0}.shot.full img{width:100%;height:100%;object-fit:cover;border-radius:0}
+.row h3{font-size:30px;font-weight:900}.row p{margin-top:12px}.row b{color:var(--blue)}.row .more{font-weight:700;text-decoration:underline;text-underline-offset:5px}.row:hover .more{color:var(--blue)}
+@media(max-width:760px){.row,.row:nth-child(even){grid-template-columns:minmax(0,1fr)}.row:nth-child(even) .shot{order:0}}
+.web{width:100%;max-width:520px;background:#fff;color:#14213d;border-radius:10px;padding:18px;font-size:14px;line-height:1.4}.web>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px}.web span{background:#f0f2f7;border-radius:6px;padding:12px 6px;text-align:center}.web .on{background:#e6edff;box-shadow:0 0 0 3px #1f5eff;font-weight:700}.web q{display:block;background:#14213d;color:#fff;border-radius:8px;padding:10px 14px}
+</style>
+<section class="band" id="projects"><div class="in"><h2>프로젝트</h2><div id="list"></div></div></section>
+<style>
+#awards{background:var(--soft)}.certs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin:22px 0 48px}.certs button{all:unset;cursor:zoom-in;display:block;width:100%;background:#fff;border-radius:10px;padding:10px;box-sizing:border-box}.certs button:focus-visible{outline:3px solid var(--blue)}.certs img{width:100%;aspect-ratio:7/10;object-fit:contain}.certs figcaption{margin-top:12px;line-height:1.45}.certs strong{display:block;font-size:20px}.certs small{font-size:14px;color:var(--mut)}.certs.s{grid-template-columns:repeat(3,minmax(0,1fr));margin-bottom:0;max-width:820px}.certs.s strong{font-size:16px}
+#awards h2{margin-bottom:30px}@media(max-width:560px){.certs{gap:12px}.certs button{padding:5px}.certs strong,.certs.s strong{font-size:15px}.certs small{font-size:13px}}
+dialog{border:0;border-radius:12px;padding:16px;background:#fff;max-width:min(92vw,680px)}dialog::backdrop{background:#0b1222cc}dialog img{max-height:78vh;margin:auto}dialog button,.chip{font:inherit;font-size:16px;min-height:44px;padding:0 18px;border-radius:8px;border:0;background:#14213d;color:#fff;cursor:pointer}dialog button{margin-top:12px}
+</style>
+<section class="band" id="awards"><div class="in"><h2>수상·수료</h2><h3>수상</h3><div class="certs" id="aw"></div><h3>수료</h3><div class="certs s" id="ce"></div></div></section>
+<style>
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px clamp(32px,6vw,96px)}.list{margin-top:26px}.list>div{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:16px;padding:16px 0;border-top:1px solid var(--line)}.list dt{color:var(--mut);font-size:16px}.list dd strong{display:block}.list dd{font-size:16px}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}@media(max-width:420px){.list>div{grid-template-columns:minmax(0,1fr);gap:2px}}
+footer{background:var(--navy);color:#fff;padding:40px max(5vw,16px)}footer .in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}footer strong{font-size:22px}
+</style>
+<section class="band"><div class="in two"><div id="career"><h2>이력</h2><dl class="list">
+<div><dt>재학 중</dt><dd><strong>홍익대학교</strong>소프트웨어융합학과</dd></div>
+<div><dt>2026</dt><dd><strong>ACK 2026 논문 게재</strong>제1저자, 한국정보처리학회</dd></div>
+<div><dt>2026.07</dt><dd><strong>AI 에이전트 개발 교육</strong>홍익대학교, 30시간. Python, LangChain, 외부 API 연동 실습</dd></div>
+<div><dt>2026.06–09</dt><dd><strong>LG Aimers 9기</strong>Phase 1 & 2 수료</dd></div>
+<div><dt>2026.05–07</dt><dd><strong>멀티모달 AX 마케팅 캠프 2기</strong>한경닷컴, 수료</dd></div>
+<div><dt>2025.04–07</dt><dd><strong>코드클럽 SW교육기부단</strong>초등학교 6학년 스크래치 수업</dd></div>
+<div><dt>활동</dt><dd><strong>개발 동아리 temp0.7 운영진</strong>주간 세미나와 분반 활동 운영</dd></div></dl></div>
+<div id="skills"><h2>기술</h2><dl class="list">
+<div><dt>백엔드</dt><dd>Java, Spring Boot, Spring Data JPA, Node.js, Python</dd></div>
+<div><dt>데이터베이스</dt><dd>MySQL, SQLite, Redis</dd></div>
+<div><dt>AI 연동</dt><dd>Claude API, 인식 모델 출력 전처리, AI 에이전트 도구</dd></div>
+<div><dt>배포·협업</dt><dd>Oracle Cloud, Git, GitHub</dd></div>
+<div><dt>AI 코딩 도구</dt><dd>Claude Code, Codex, Gemini CLI. 생성된 코드는 직접 검토하고 고쳐서 씁니다</dd></div></dl></div></div></section>
+</div>
+<style>
+.top{background:var(--soft)}.top .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px 56px;align-items:end}.top h2{font-size:clamp(34px,5vw,52px)}.top p{font-size:19px}.top b{color:var(--blue)}
+.big{max-width:1240px;margin:auto}.big img{border-radius:12px;margin:auto;max-height:680px;width:auto}.big figcaption{font-size:14px;color:var(--mut);margin-top:10px;text-align:center}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:36px;margin-top:56px}.cols h3{margin-bottom:10px}.how{margin-top:56px;background:var(--navy);color:#fff;border-radius:14px;padding:clamp(24px,4vw,48px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:20px 48px}.how h3{font-size:26px;font-weight:900}.how p+p{margin-top:12px}
+.meta{display:grid;grid-template-columns:repeat(3,auto);justify-content:space-between;gap:16px 40px;margin-top:48px;padding-top:22px;border-top:1px solid var(--line)}.meta dt{color:var(--mut);font-size:15px}.pn{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:48px}.pn a{padding:10px 0;font-weight:700}
+@media(max-width:760px){.top .in,.cols,.how,.meta{grid-template-columns:minmax(0,1fr)}}
+.calc{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);border-radius:14px;overflow:hidden;margin-top:56px}.calc>div{padding:clamp(20px,3vw,36px)}.calc>div:first-child{background:var(--soft)}.it{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;padding:6px 0}.it span:last-child{display:flex;align-items:center;gap:8px}.it output{width:1.6em;text-align:center;font-weight:700}.it button{width:44px;height:44px;border-radius:8px;border:1px solid var(--line);background:var(--bg);color:var(--ink);font:700 20px/1 sans-serif;cursor:pointer}
+#res{color:#fff;background:#14213d;display:flex;flex-direction:column;justify-content:center}#res strong{font-size:clamp(64px,9vw,104px);line-height:1;font-weight:900}#res b{font-size:24px}#res.mid{background:#1f5eff}#res.low{background:#52607a}@media(max-width:760px){.calc{grid-template-columns:minmax(0,1fr)}}
+</style>
+<div id="details"></div>
+</main>
+<footer><div class="in"><strong>윤민재</strong><span>홍익대학교 소프트웨어융합학과 · 백엔드 / AI 서비스 연동</span><span><a href="mailto:ymj31799@gmail.com">ymj31799@gmail.com</a> &nbsp; <a href="https://github.com/minjae-yun">github.com/minjae-yun</a></span></div></footer>
+<dialog id="zoom"><img alt=""><button type="button" id="zoomx">닫기</button></dialog>
+<script>{
+const $=s=>document.querySelector(s);
+const web='<div class="web" role="img" aria-label="웹페이지에서 눌러야 할 메뉴를 표시하는 예시 그림"><q>주차 요금을 알고 싶어요</q><div><span>민원 안내</span><span>생활 정보</span><span>시정 소식</span><span>교통</span><span class="on">주차 요금</span><span>공원</span></div></div>';
+const P=[
+{id:'presend',n:'PreSend-Guard',s:'생성형 AI에 보내기 직전에 개인정보를 찾아 알리는 크롬 확장 프로그램',r:'ACK 2026 논문 게재, 제1저자',i:'presend',alt:'개인정보를 찾아 원문과 가린 문장을 비교해 주는 경고 화면',cap:'경고 화면을 같은 구성으로 다시 그린 이미지',
+ a:['문제',['AI에 메일이나 회의 자료를 붙여 넣다 보면 이름과 연락처까지 보내기 쉽습니다.','전송 직전에 실수를 알려 줄 장치가 없었습니다.']],b:['맡은 일',['4인 팀의 팀장, 프로젝트 총괄','Spring Boot 분석 API와 위험도 계산','MySQL 저장과 대시보드 연동','확장 프로그램과 분석 API 연동']],c:['결과',['원문과 가린 문장을 비교하고, 보내는 방법은 사용자가 선택','ACK 2026 논문 게재, 제1저자']],
+ h:'서로 다른 데이터 형식을 API 명세로 맞췄습니다',p:['확장 프로그램과 서버를 합쳐 보니 서로 기대한 데이터 형식이 달랐습니다. 화면에 필요한 값부터 정리해 API 명세를 만들었습니다.','그다음 서버가 받은 값, 화면으로 돌아온 결과, DB에 저장된 기록을 차례로 확인하며 연결했습니다.'],m:['2026.01–12','NEXUS, 4명','Java, Spring Boot, JPA, MySQL, 정규표현식, 한국어 NER'],calc:1},
+{id:'ongeul',n:'온글',s:'PDF를 시각장애인용 전자책으로 바꾸기 전에 사람이 결과를 확인하고 고치는 도구',r:'교내 창의융합 캡스톤디자인 경진대회 우수상',i:'ongeul',alt:'인식 결과와 원본을 나란히 보여 주는 검수 화면',cap:'예시 문서를 넣어 같은 배치로 다시 그린 검수 화면',
+ a:['문제',['PDF에는 글뿐 아니라 표, 수식, 악보도 있어 AI가 잘못 읽는 부분이 생깁니다.','콘텐츠마다 인식 결과의 형태도 다릅니다.']],b:['맡은 일',['글, 수식, 악보 인식 모델 연동','모델마다 다른 결과 전처리','검수 화면 UI·UX 설계']],c:['결과',['인식 결과와 원본을 비교하며 바로 수정','2026 교내 캡스톤디자인 우수상']],
+ h:'AI 결과를 그대로 믿지 않는 단계를 만들었습니다',p:['모델마다 다른 결과를 검수 화면에서 쓸 수 있는 형태로 정리했습니다.','인식 결과를 누르면 원본의 같은 자리가 표시되게 배치해, 틀린 부분을 찾고 고치는 과정을 한 화면에 모았습니다.'],m:['2026.08–10','Temp0.7','인식 모델 연동, 결과 전처리, UI·UX 설계']},
+{id:'droplog',n:'DROPLOG, 배그 전적 봇',s:'친구들과 한 경기 기록을 모아 팀원별 전적과 변화를 보여 주는 디스코드 봇과 웹',r:'523경기 수집, 지금도 운영 중',i:'droplog',alt:'평균 딜량과 K/D, 주간 변화를 보여 주는 개인 전적 화면',cap:'실제 운영 화면, 2026년 12월',
+ a:['문제',['여러 판을 하고 나면 팀원별 기록을 한눈에 보기 어려웠습니다.']],b:['맡은 일',['기획, 개발, 배포, 운영 전부','AI 코딩 도구로 초안을 만들고 직접 검토해 수정']],c:['결과',['523경기 기록 수집','친구들이 실제로 쓰는 서비스로 운영']],
+ h:'반복되는 API 호출을 줄였습니다',p:['같은 기록을 짧은 시간에 여러 번 조회하면 외부 API 호출이 낭비됩니다. 닉네임 검색, 전적, 경기 조회 결과를 2분 동안 저장해 두고 다시 씁니다.','디스코드 봇이 PUBG API에서 가져온 기록을 SQLite에 저장하고, 웹에서 개인 전적과 랭킹을 조회합니다.'],m:['2026.08–현재','개인 프로젝트','Node.js, PUBG API, SQLite, Discord, Oracle Cloud'],g:'https://github.com/minjae-yun/pubg-bot'},
+{id:'physicar',n:'PhysiCar',s:'AI 에이전트가 도구를 한 번 호출하면 실제 차가 트랙을 돌며 숫자를 찍어 오는 과제',r:'한밭모비 AI PhysiCar 캠프 금상',i:'car',full:1,alt:'숫자 상자가 놓인 실제 트랙과 차량',cap:'캠프에서 달린 실제 트랙',
+ a:['문제',['적은 크레딧으로 트랙을 완주하고, 상자 다섯 개의 숫자를 순서대로 읽어야 했습니다.']],b:['맡은 일',['실제 차의 주행 조정','크레딧 사용량 점검']],c:['결과',['제14회 한밭모비 AI PhysiCar 캠프 금상','시뮬레이터에서 준비한 코드를 실제 차에 적용']],
+ h:'경로를 벗어난 실제 차를 주황색 선에 맞췄습니다',p:['시뮬레이터에서 준비한 코드를 실제 차에 옮기자 예상한 경로를 벗어났습니다. 카메라로 본 주황색 선을 트랙 지도와 맞춰, 달리는 중에 위치를 바로잡도록 주행 코드를 고쳤습니다.','경로와 속도, 촬영 위치는 코드가 정하고, 에이전트는 도구를 호출하고 사진 속 숫자를 읽습니다.'],m:['2026.12','4명','Python, OpenCV, AI 에이전트 도구']},
+{id:'guider',n:'Guider',s:'원하는 정보를 물어보면 지금 보는 웹페이지에서 눌러야 할 곳을 알려 주는 서비스',r:'세종 AX 해커톤 최우수상',html:web,cap:'동작을 설명하는 예시 그림',
+ a:['문제',['공공 웹사이트는 메뉴 이름과 위치가 제각각이라 원하는 정보를 찾기 어렵습니다.']],b:['맡은 일',['백엔드 서버 초기 설정','Redis 캐시 저장·조회와 가이드 API 캐시 흐름','모호한 질문에 되묻는 응답과 선택지 화면']],c:['결과',['질문에 맞는 클릭 순서를 안내하고 버튼을 강조','2026 세종 AX 해커톤 최우수상']],
+ h:'같은 질문은 캐시로 답하고, 모호한 질문은 되묻습니다',p:['같은 페이지에서 같은 질문이 오면 AI를 다시 부르지 않고, Redis에 저장해 둔 결과를 바로 돌려주도록 흐름을 만들었습니다.','뜻이 여러 개인 질문은 AI가 짐작해서 답하지 않습니다. 선택지 2~4개를 보여주고, 사용자가 고른 답으로 다시 질문합니다.'],m:['2026.07–11','조홍소, 6명','Node.js, Express, Redis, Claude API'],g:'https://github.com/wonjae1230/Guider'}];
+const pic=p=>p.html||`<img src="img/${p.i}.jpg" alt="${p.alt}">`;
+$('#list').innerHTML=P.map(p=>`<a class="row" href="#${p.id}"><div class="shot${p.full?' full':''}">${pic(p)}</div><div><h3>${p.n}</h3><p>${p.s}</p><p><b>${p.r}</b></p><p class="mut">${p.m[2]}</p><p class="more">자세히 보기</p></div></a>`).join('');
+const col=x=>`<div><h3>${x[0]}</h3>${x[1].length>1?`<ul>${x[1].map(t=>`<li>${t}</li>`).join('')}</ul>`:`<p>${x[1][0]}</p>`}</div>`;
+const calc=`<section class="calc" aria-labelledby="ct"><div><h3 id="ct">위험도 점수를 직접 계산해 보세요</h3><p class="mut">문장에서 찾은 항목 수를 바꾸면 서버의 판정이 달라집니다. 처음 값은 위 화면의 문장이고, 점수는 발표 자료의 기준입니다.</p><div id="items"></div></div><div id="res" aria-live="polite"></div></section>`;
+$('#details').innerHTML=P.map((p,i)=>{const q=P[(i+1)%P.length];return `<article id="${p.id}" hidden><header class="band top"><div class="in"><div><p><b>${p.r}</b></p><h2 tabindex="-1">${p.n}</h2></div><p>${p.s}</p></div></header><div class="band"><div class="in"><figure class="big">${p.html?`<div class="shot" style="aspect-ratio:auto;padding:48px 16px">${web}</div>`:pic(p)}<figcaption>${p.cap}</figcaption></figure>${p.calc?calc:''}<div class="cols">${col(p.a)+col(p.b)+col(p.c)}</div><section class="how"><h3>${p.h}</h3><div>${p.p.map(t=>`<p>${t}</p>`).join('')}</div></section><dl class="meta"><div><dt>기간</dt><dd>${p.m[0]}</dd></div><div><dt>팀</dt><dd>${p.m[1]}</dd></div><div><dt>기술</dt><dd>${p.m[2]}</dd></div></dl>${p.g?`<p style="margin-top:24px"><a href="${p.g}" style="font-weight:700">GitHub에서 코드 보기</a></p>`:''}<nav class="pn" style="all:unset;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;margin-top:48px" aria-label="다른 프로젝트"><a href="#projects" style="font-weight:700;padding:10px 0;color:var(--ink)">프로젝트 목록</a><a href="#${q.id}" style="font-weight:700;padding:10px 0;color:var(--ink)">다음: ${q.n}</a></nav></div></div></article>`}).join('');
+const cert=(a)=>a.map(([f,t,s])=>`<figure><button type="button" data-f="${f}" aria-label="${t} 크게 보기"><img src="img/${f}.jpg" alt="${t} ${f[0]=='a'?'상장':'수료증'}"></button><figcaption><strong>${t}</strong><small>${s}</small></figcaption></figure>`).join('');
+$('#aw').innerHTML=cert([['award1','금상','제14회 한밭모비 AI PhysiCar 캠프, 2026.12.29'],['award2','최우수상','세종 AX 해커톤, 2026.08.17'],['award3','우수상','교내 창의융합 캡스톤디자인 경진대회, 2026.10.20']]);
+$('#ce').innerHTML=cert([['cert1','LG Aimers 9기','2026.06–09'],['cert2','멀티모달 AX 마케팅 캠프','2026.05–07'],['cert3','코드클럽 SW교육기부단','2025.04–07']]);
+const Z=$('#zoom');for(const b of document.querySelectorAll('.certs button'))b.onclick=()=>{const i=b.querySelector('img');Z.querySelector('img').src=i.src;Z.querySelector('img').alt=i.alt;Z.showModal()};
+$('#zoomx').onclick=()=>Z.close();Z.onclick=e=>{if(e.target===Z)Z.close()};
+const I=[['주민등록번호',40,0],['전화번호',20,0],['이메일',20,0],['계좌번호',20,0],['이름',10,1],['기관명',10,3],['지역명',10,2]];
+$('#items').innerHTML=I.map((x,i)=>`<div class="it"><span>${x[0]} <span class="mut">${x[1]}점</span></span><span><button type="button" data-i="${i}" data-d="-1" aria-label="${x[0]} 줄이기">−</button><output id="n${i}"></output><button type="button" data-i="${i}" data-d="1" aria-label="${x[0]} 늘리기">+</button></span></div>`).join('');
+const draw=()=>{I.forEach((x,i)=>$('#n'+i).textContent=x[2]);const bonus=I[4][2]&&(I[5][2]||I[6][2])?10:0,t=I.reduce((s,x)=>s+x[1]*x[2],0)+bonus,r=$('#res');
+r.className=t>=40?'':t?'mid':'low';r.innerHTML=`<strong>${t}점</strong><b>${t>=40?'HIGH, 마스킹 권고':t?'MEDIUM, 경고 후 사용자가 선택':'LOW, 그대로 전송'}</b><p>${bonus?'이름과 기관·지역이 함께 나와 10점을 더했습니다.':'40점 이상이면 가려서 보내도록 권합니다.'}</p>`};
+$('#items').onclick=e=>{const b=e.target.closest('button');if(!b)return;const x=I[b.dataset.i];x[2]=Math.max(0,Math.min(9,x[2]+ +b.dataset.d));draw()};draw();
+const go=()=>{const h=location.hash.slice(1),p=P.find(x=>x.id===h);$('#homeview').hidden=!!p;for(const a of document.querySelectorAll('article'))a.hidden=a.id!==h;
+if(p){scrollTo({top:0,behavior:'instant'});$('#'+h+' h2').focus({preventScroll:true})}else if(h)document.getElementById(h)?.scrollIntoView()};
+addEventListener('hashchange',go);go();
+}</script></body></html>
